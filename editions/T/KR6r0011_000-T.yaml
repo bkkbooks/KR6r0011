@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0011/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 歷代三寶紀
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T49/T49n2034.xml
+    old_id: T49n2034
+hash: sha256:903006a6fc86fdffa1b207a4616da1f300a7ae2aa438d5b97b7046b457982d1d

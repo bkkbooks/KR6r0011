@@ -1,0 +1,2634 @@
+canonical_identifier: bkk:krp/KR6r0011/v1
+canonical_location: https://kanripo.org/bkk/KR6r0011/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 歷代三寶紀
+  identifiers:
+    alt_id:
+    - T49n2034
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T49/T49n2034.xml
+    old_id: T49n2034
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit6
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit5
+- short: 聖
+  label: 聖
+  source_xml_id: wit10
+- short: 聖乙
+  label: 聖乙
+  source_xml_id: wit11
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0011_000.yaml, hash: 'sha256:903006a6fc86fdffa1b207a4616da1f300a7ae2aa438d5b97b7046b457982d1d'}
+  - {seq: 1, filename: KR6r0011_001.yaml, hash: 'sha256:0826dfcb20e7beaaa4bfca7dcb4a952aab2ed25557b35f89a86c39f4d384f5b6'}
+  - {seq: 2, filename: KR6r0011_002.yaml, hash: 'sha256:427f8670c8fd1d42281d8c402db2676a9a43ae4127d5554627b71a7aebaa8ebc'}
+  - {seq: 3, filename: KR6r0011_003.yaml, hash: 'sha256:99a5ef8844e11080366471d8b30136e03064e2e5ad093b2d730c81246b9770ce'}
+  - {seq: 4, filename: KR6r0011_004.yaml, hash: 'sha256:4e14a996907e2cc6d815b66c41253aca6f11c7a00e3248c0e150f2f47525116f'}
+  - {seq: 5, filename: KR6r0011_005.yaml, hash: 'sha256:5daea94e88930daf141f36eb6bad10e4c556bfddb6fad4fdb9e0c4851f863c55'}
+  - {seq: 6, filename: KR6r0011_006.yaml, hash: 'sha256:1ef2d5feb9952a5a2b2bfb1608db2e16ea580e0b17aa68a23df073174bd673b5'}
+  - {seq: 7, filename: KR6r0011_007.yaml, hash: 'sha256:0d250238df546893c2b13f873ae5dd6657887f2903daaee7075c4a1176ddfe85'}
+  - {seq: 8, filename: KR6r0011_008.yaml, hash: 'sha256:b03f638af354ce2e293cfb18c2bd6b86b78c551af959ce77fc088cf6a2cfac26'}
+  - {seq: 9, filename: KR6r0011_009.yaml, hash: 'sha256:5e511598806eca77f4d9940c60daae49160d89da238b5472c39efd7aee31f6fa'}
+  - {seq: 10, filename: KR6r0011_010.yaml, hash: 'sha256:5471ed524d15a0f1338dbe4e5ee1dfac4a1b8aef0e3a160560678dd502a86b2a'}
+  - {seq: 11, filename: KR6r0011_011.yaml, hash: 'sha256:76dc9b52028378c2fd7d980fdcf54527d4077e609327b6c513f5b30b0bf9efc0'}
+  - {seq: 12, filename: KR6r0011_012.yaml, hash: 'sha256:7d3a760cf31cbba4d04cac1b8492414677ef4b947d239ebbfd5d5223b2697cda'}
+  - {seq: 13, filename: KR6r0011_013.yaml, hash: 'sha256:9553e91b6571d1baf735315b05263fb284897856de3627de962cd6da93e3554f'}
+  - {seq: 14, filename: KR6r0011_014.yaml, hash: 'sha256:078858c976fed6ea331a18263d285b7daaa5f0bfca9dc64486b642560a3ac355'}
+  - {seq: 15, filename: KR6r0011_015.yaml, hash: 'sha256:6701a6dabf8ed5afc2503b1c238b657445afe2852de5f1bbce74dec09738bf4f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0011_001.markers.yaml, hash: 'sha256:8c34efbbbe2f5a572c63f946de8d1b950bf1b99a808e256f47923524c1a3a13e'}
+  - {seq: 2, role: markers, filename: assets/KR6r0011_002.markers.yaml, hash: 'sha256:d9d40cab82618d7c02ec04a132f8799320249448b85d6efe1ad139aee972bfa1'}
+  - {seq: 3, role: markers, filename: assets/KR6r0011_003.markers.yaml, hash: 'sha256:a5bcfcc3c6853e407864a55eca01ed04509e8fe333d6f2b36a6e425a57b078f9'}
+  - {seq: 4, role: markers, filename: assets/KR6r0011_004.markers.yaml, hash: 'sha256:330581b2eec82bd7517b6304f677db48e9ca850ba8b6fdfd280afe86ce2243de'}
+  - {seq: 5, role: markers, filename: assets/KR6r0011_005.markers.yaml, hash: 'sha256:2a847910aa75db2a6d2e152a91ed9d1d8d70f7ee8e33053b62f920957cc3b30f'}
+  - {seq: 6, role: markers, filename: assets/KR6r0011_006.markers.yaml, hash: 'sha256:fe65484dfaa8da59ba34d2a2c02698cd789a0dfa77428defa612834164562f65'}
+  - {seq: 7, role: markers, filename: assets/KR6r0011_007.markers.yaml, hash: 'sha256:446179e7fbb1e767cc43e1c1ac7161e890c1085dd59bed81abb40ec2d6f531f5'}
+  - {seq: 8, role: markers, filename: assets/KR6r0011_008.markers.yaml, hash: 'sha256:c135258f8daf81fc3096af0e398e6dad7f6ca302953cf7d05782802344717b02'}
+  - {seq: 9, role: markers, filename: assets/KR6r0011_009.markers.yaml, hash: 'sha256:af75b88afdf911f9a292579699c0ae5e0873aeb2bf7e866782f655c8abf0dde7'}
+  - {seq: 10, role: markers, filename: assets/KR6r0011_010.markers.yaml, hash: 'sha256:4a53bd88a15249f714381c51fb3da0f22998c38057cb377457599d45de975890'}
+  - {seq: 11, role: markers, filename: assets/KR6r0011_011.markers.yaml, hash: 'sha256:bdd65761cb9e613b17cee04df5739fa76a71bcbb2daf327a0a7503bd0fa2c94e'}
+  - {seq: 12, role: markers, filename: assets/KR6r0011_012.markers.yaml, hash: 'sha256:98cf8c87cc9a062e8e6c54b5cb0dd858d4feb15858b9e05b138be70f9c82af41'}
+  - {seq: 13, role: markers, filename: assets/KR6r0011_013.markers.yaml, hash: 'sha256:1efcdd73b86e959c7b56b3fe50696e0fcf7d4a083fafe40116769eccde36f492'}
+  - {seq: 14, role: markers, filename: assets/KR6r0011_014.markers.yaml, hash: 'sha256:d677a61c26d79153adb5b82e3b5e13e1ac413af5e2643800543570a0a8b2b8e8'}
+  - {seq: 15, role: markers, filename: assets/KR6r0011_015.markers.yaml, hash: 'sha256:6c77d53ff0d5285941b5c10b1d3ab0acdbc21ed3da737ea15cfd14f0d6dde660'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0011_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5838
+  label: 歷代三寶紀卷第一帝年上周秦
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0011_T_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 1 帝年上（周秦）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0011_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4698
+  label: 歷代三寶紀卷第二帝年次前漢新王後漢
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0011_T_002-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 2 帝年次（前漢　新王　後漢）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0011_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7793
+  label: 歷代三寶紀卷第三帝年下魏晉宋齊梁周大隋
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0011_T_003-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 3 帝年下（魏　晉　宋　齊　梁　周　大隋）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 8090
+  label: 歷代三寶紀卷第四譯經後漢
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 1 譯經（後漢）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-2
+    span:
+    - body
+    - 597
+    - 597
+  label: 1 迦葉摩騰
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-3
+    span:
+    - body
+    - 944
+    - 944
+  label: 2 竺法蘭
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-4
+    span:
+    - body
+    - 1196
+    - 1196
+  label: 3 安世高
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-5
+    span:
+    - body
+    - 4390
+    - 4390
+  label: 4 支婁迦讖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-6
+    span:
+    - body
+    - 5544
+    - 5544
+  label: 5 安玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-7
+    span:
+    - body
+    - 5700
+    - 5700
+  label: 6 竺佛朔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-8
+    span:
+    - body
+    - 5837
+    - 5837
+  label: 7 支曜
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-9
+    span:
+    - body
+    - 6081
+    - 6081
+  label: 8 康巨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-10
+    span:
+    - body
+    - 6124
+    - 6124
+  label: 9 嚴佛調
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-11
+    span:
+    - body
+    - 6327
+    - 6327
+  label: 10 康孟詳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-12
+    span:
+    - body
+    - 6456
+    - 6456
+  label: 11 曇果
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-13
+    span:
+    - body
+    - 6512
+    - 6512
+  label: 12 竺大力
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0011_T_004-mulu-14
+    span:
+    - body
+    - 6585
+    - 6585
+  label: 13 失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 7077
+  label: 歷代三寶紀卷第五譯經魏吳
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-1
+    span:
+    - body
+    - 686
+    - 686
+  label: 1 魏
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-2
+    span:
+    - body
+    - 687
+    - 687
+  label: 1 曇柯迦羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-3
+    span:
+    - body
+    - 917
+    - 917
+  label: 2 康僧鎧
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-4
+    span:
+    - body
+    - 1052
+    - 1052
+  label: 3 曇諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-5
+    span:
+    - body
+    - 1150
+    - 1150
+  label: 4 白延
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-6
+    span:
+    - body
+    - 1340
+    - 1340
+  label: 5 支彊梁接
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-7
+    span:
+    - body
+    - 1435
+    - 1435
+  label: 6 安法賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-8
+    span:
+    - body
+    - 1513
+    - 1513
+  label: 2 吳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-9
+    span:
+    - body
+    - 1514
+    - 1514
+  label: 1 維祇難
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-10
+    span:
+    - body
+    - 1633
+    - 1633
+  label: 2 竺律炎
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-11
+    span:
+    - body
+    - 1751
+    - 1751
+  label: 3 支謙
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-12
+    span:
+    - body
+    - 4326
+    - 4326
+  label: 4 康僧會
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0011_T_005-mulu-13
+    span:
+    - body
+    - 5838
+    - 5838
+  label: 3 失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 8872
+  label: 歷代三寶紀卷第六譯經西晉
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-1
+    span:
+    - body
+    - 575
+    - 575
+  label: 1 竺法護
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-2
+    span:
+    - body
+    - 4993
+    - 4993
+  label: 2 彊梁婁至
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-3
+    span:
+    - body
+    - 5034
+    - 5034
+  label: 3 安法欽
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-4
+    span:
+    - body
+    - 5210
+    - 5210
+  label: 4 無羅叉（朱士行）
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-5
+    span:
+    - body
+    - 5647
+    - 5647
+  label: 5 聶承遠
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-6
+    span:
+    - body
+    - 5767
+    - 5767
+  label: 6 竺叔蘭
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-7
+    span:
+    - body
+    - 5866
+    - 5866
+  label: 7 聶道真
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-8
+    span:
+    - body
+    - 6540
+    - 6540
+  label: 8 白法祖
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-9
+    span:
+    - body
+    - 6850
+    - 6850
+  label: 9 法立
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-10
+    span:
+    - body
+    - 6960
+    - 6960
+  label: 10 衛士度
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-11
+    span:
+    - body
+    - 7052
+    - 7052
+  label: 11 支敏度
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-12
+    span:
+    - body
+    - 7132
+    - 7132
+  label: 12 法炬
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-13
+    span:
+    - body
+    - 8586
+    - 8586
+  label: 13 支法度
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0011_T_006-mulu-14
+    span:
+    - body
+    - 8735
+    - 8735
+  label: 14 失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 7917
+  label: 歷代三寶紀卷第七譯經東晉
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-1
+    span:
+    - body
+    - 768
+    - 768
+  label: 1 帛尸梨蜜多羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-2
+    span:
+    - body
+    - 991
+    - 991
+  label: 2 支道根
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-3
+    span:
+    - body
+    - 1055
+    - 1055
+  label: 3 康法邃
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-4
+    span:
+    - body
+    - 1093
+    - 1093
+  label: 4 曇無蘭
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-5
+    span:
+    - body
+    - 2395
+    - 2395
+  label: 5 康道和
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-6
+    span:
+    - body
+    - 2442
+    - 2442
+  label: 6 迦留陀伽
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-7
+    span:
+    - body
+    - 2495
+    - 2495
+  label: 7 僧伽提婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-8
+    span:
+    - body
+    - 2825
+    - 2825
+  label: 8 卑摩羅叉
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-9
+    span:
+    - body
+    - 2959
+    - 2959
+  label: 9 曇摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-10
+    span:
+    - body
+    - 3051
+    - 3051
+  label: 10 佛馱跋陀羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-11
+    span:
+    - body
+    - 3509
+    - 3509
+  label: 11 法顯
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-12
+    span:
+    - body
+    - 3905
+    - 3905
+  label: 12 祇多蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-13
+    span:
+    - body
+    - 4279
+    - 4279
+  label: 13 竺難提
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-14
+    span:
+    - body
+    - 4407
+    - 4407
+  label: 14 竺法力
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-15
+    span:
+    - body
+    - 4486
+    - 4486
+  label: 15 嵩公
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-16
+    span:
+    - body
+    - 4558
+    - 4558
+  label: 16 退公
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-17
+    span:
+    - body
+    - 4602
+    - 4602
+  label: 17 法勇
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-18
+    span:
+    - body
+    - 4634
+    - 4634
+  label: 18 慧遠
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-19
+    span:
+    - body
+    - 5701
+    - 5701
+  label: 19 竺僧敷
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-20
+    span:
+    - body
+    - 5810
+    - 5810
+  label: 20 曇詵
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-21
+    span:
+    - body
+    - 5850
+    - 5850
+  label: 21 支遁
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-22
+    span:
+    - body
+    - 6286
+    - 6286
+  label: 22 竺僧度
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-23
+    span:
+    - body
+    - 6910
+    - 6910
+  label: 23 竺道祖
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-24
+    span:
+    - body
+    - 6978
+    - 6978
+  label: 24 支敏度
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-25
+    span:
+    - body
+    - 7012
+    - 7012
+  label: 25 康法暢
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-26
+    span:
+    - body
+    - 7074
+    - 7074
+  label: 26 竺法濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-27
+    span:
+    - body
+    - 7099
+    - 7099
+  label: 27 曇微
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0011_T_007-mulu-28
+    span:
+    - body
+    - 7229
+    - 7229
+  label: 28 失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 10293
+  label: 歷代三寶紀卷第八譯經苻秦姚秦
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-1
+    span:
+    - body
+    - 851
+    - 851
+  label: 1 苻秦
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-2
+    span:
+    - body
+    - 853
+    - 853
+  label: 1 曇摩持
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-3
+    span:
+    - body
+    - 928
+    - 928
+  label: 2 慧常
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-4
+    span:
+    - body
+    - 977
+    - 977
+  label: 3 曇摩蜱
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-5
+    span:
+    - body
+    - 1055
+    - 1055
+  label: 4 鳩摩羅佛提
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-6
+    span:
+    - body
+    - 1124
+    - 1124
+  label: 5 曇摩難提
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-7
+    span:
+    - body
+    - 1414
+    - 1414
+  label: 6 僧伽跋澄
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-8
+    span:
+    - body
+    - 1542
+    - 1542
+  label: 7 僧伽提婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-9
+    span:
+    - body
+    - 1825
+    - 1825
+  label: 8 道安
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-10
+    span:
+    - body
+    - 2927
+    - 2927
+  label: 2 姚秦
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-11
+    span:
+    - body
+    - 2929
+    - 2929
+  label: 1 竺佛念
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-12
+    span:
+    - body
+    - 3350
+    - 3350
+  label: 2 曇摩耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-13
+    span:
+    - body
+    - 3527
+    - 3527
+  label: 3 弗若多羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-14
+    span:
+    - body
+    - 3659
+    - 3659
+  label: 4 鳩摩羅什
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-15
+    span:
+    - body
+    - 6385
+    - 6385
+  label: 5 佛馱耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-16
+    span:
+    - body
+    - 7594
+    - 7594
+  label: 6 僧肇
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-17
+    span:
+    - body
+    - 9339
+    - 9339
+  label: 7 僧叡
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0011_T_008-mulu-18
+    span:
+    - body
+    - 9623
+    - 9623
+  label: 8 道恒
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 8057
+  label: 歷代三寶紀卷第九譯經西秦北涼元魏高齊陳氏
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-1
+    span:
+    - body
+    - 1475
+    - 1475
+  label: 1 乞伏西秦
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-2
+    span:
+    - body
+    - 1479
+    - 1479
+  label: 1 聖堅
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-3
+    span:
+    - body
+    - 2031
+    - 2031
+  label: 2 失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-4
+    span:
+    - body
+    - 2136
+    - 2136
+  label: 2 沮渠北涼
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-5
+    span:
+    - body
+    - 2140
+    - 2140
+  label: 1 道龔
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-6
+    span:
+    - body
+    - 2196
+    - 2196
+  label: 2 法眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-7
+    span:
+    - body
+    - 2251
+    - 2251
+  label: 3 僧伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-8
+    span:
+    - body
+    - 2340
+    - 2340
+  label: 4 曇摩讖
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-9
+    span:
+    - body
+    - 3180
+    - 3180
+  label: 5 沮渠京聲
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-10
+    span:
+    - body
+    - 3320
+    - 3320
+  label: 6 浮陀跋摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-11
+    span:
+    - body
+    - 3481
+    - 3481
+  label: 7 智猛
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-12
+    span:
+    - body
+    - 3547
+    - 3547
+  label: 8 曇覺
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-13
+    span:
+    - body
+    - 3606
+    - 3606
+  label: 9 失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-14
+    span:
+    - body
+    - 3697
+    - 3697
+  label: 3 元魏北臺
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-15
+    span:
+    - body
+    - 3697
+    - 3697
+  label: 1 曇曜
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-16
+    span:
+    - body
+    - 3907
+    - 3907
+  label: 2 曇靜
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-17
+    span:
+    - body
+    - 4052
+    - 4052
+  label: 3 吉迦夜
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-18
+    span:
+    - body
+    - 4219
+    - 4219
+  label: 4 曇辯
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-19
+    span:
+    - body
+    - 4279
+    - 4279
+  label: 4 元魏南京
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-20
+    span:
+    - body
+    - 4283
+    - 4283
+  label: 1 曇摩留支
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-21
+    span:
+    - body
+    - 4398
+    - 4398
+  label: 2 法場
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-22
+    span:
+    - body
+    - 4445
+    - 4445
+  label: 3 菩提流支
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-23
+    span:
+    - body
+    - 5381
+    - 5381
+  label: 4 勒那摩提
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-24
+    span:
+    - body
+    - 5621
+    - 5621
+  label: 5 佛陀扇多
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-25
+    span:
+    - body
+    - 5839
+    - 5839
+  label: 5 元魏鄴都
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-26
+    span:
+    - body
+    - 5843
+    - 5843
+  label: 1 瞿曇般若流支
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-27
+    span:
+    - body
+    - 6218
+    - 6218
+  label: 2 月婆首那
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-28
+    span:
+    - body
+    - 6300
+    - 6300
+  label: 3 楊衒之
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-29
+    span:
+    - body
+    - 6690
+    - 6690
+  label: 4 李廓
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-30
+    span:
+    - body
+    - 6731
+    - 6731
+  label: 6 高齊
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-31
+    span:
+    - body
+    - 6731
+    - 6731
+  label: 1 那連提耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-32
+    span:
+    - body
+    - 6922
+    - 6922
+  label: 2 萬天懿
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-33
+    span:
+    - body
+    - 6996
+    - 6996
+  label: 7 陳氏
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-34
+    span:
+    - body
+    - 6998
+    - 6998
+  label: 1 俱那羅陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-35
+    span:
+    - body
+    - 7737
+    - 7737
+  label: 2 月婆首那
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0011_T_009-mulu-36
+    span:
+    - body
+    - 7987
+    - 7987
+  label: 3 須菩提
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 7298
+  label: 歷代三寶紀卷第十譯經宋
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-1
+    span:
+    - body
+    - 881
+    - 881
+  label: 1 佛陀什
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-2
+    span:
+    - body
+    - 1119
+    - 1119
+  label: 2 智嚴
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-3
+    span:
+    - body
+    - 1400
+    - 1400
+  label: 3 寶雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-4
+    span:
+    - body
+    - 1631
+    - 1631
+  label: 4 慧嚴
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-5
+    span:
+    - body
+    - 1896
+    - 1896
+  label: 5 伊葉波羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-6
+    span:
+    - body
+    - 1947
+    - 1947
+  label: 6 求那跋摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-7
+    span:
+    - body
+    - 3265
+    - 3265
+  label: 7 僧伽跋摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-8
+    span:
+    - body
+    - 3475
+    - 3475
+  label: 8 求那跋陀羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-9
+    span:
+    - body
+    - 5027
+    - 5027
+  label: 9 曇摩蜜多
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-10
+    span:
+    - body
+    - 5335
+    - 5335
+  label: 10 畺良耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-11
+    span:
+    - body
+    - 5455
+    - 5455
+  label: 11 曇無竭
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-12
+    span:
+    - body
+    - 5590
+    - 5590
+  label: 12 沮渠京聲
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-13
+    span:
+    - body
+    - 6094
+    - 6094
+  label: 13 功德直
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-14
+    span:
+    - body
+    - 6227
+    - 6227
+  label: 14 慧簡
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-15
+    span:
+    - body
+    - 6634
+    - 6634
+  label: 15 僧璩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-16
+    span:
+    - body
+    - 6684
+    - 6684
+  label: 16 法穎
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-17
+    span:
+    - body
+    - 6766
+    - 6766
+  label: 17 法眷
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-18
+    span:
+    - body
+    - 6873
+    - 6873
+  label: 18 翔公
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-19
+    span:
+    - body
+    - 6941
+    - 6941
+  label: 19 道嚴
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-20
+    span:
+    - body
+    - 6999
+    - 6999
+  label: 20 勇公
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-21
+    span:
+    - body
+    - 7096
+    - 7096
+  label: 21 法海
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-22
+    span:
+    - body
+    - 7209
+    - 7209
+  label: 22 先公
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0011_T_010-mulu-23
+    span:
+    - body
+    - 7270
+    - 7270
+  label: 23 道儼
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 9317
+  label: 歷代三寶紀卷第十一譯經齊梁周
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-1
+    span:
+    - body
+    - 1143
+    - 1143
+  label: 1 齊
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-2
+    span:
+    - body
+    - 1144
+    - 1144
+  label: 1 曇摩伽陀耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-3
+    span:
+    - body
+    - 1213
+    - 1213
+  label: 2 摩訶乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-4
+    span:
+    - body
+    - 1261
+    - 1261
+  label: 3 僧伽跋陀羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-5
+    span:
+    - body
+    - 1705
+    - 1705
+  label: 4 達摩摩提
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-6
+    span:
+    - body
+    - 1935
+    - 1935
+  label: 5 求那毘地
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-7
+    span:
+    - body
+    - 2025
+    - 2025
+  label: 6 法度
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-8
+    span:
+    - body
+    - 2075
+    - 2075
+  label: 7 法願
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-9
+    span:
+    - body
+    - 2166
+    - 2166
+  label: 8 王宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-10
+    span:
+    - body
+    - 2240
+    - 2240
+  label: 9 曇景
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-11
+    span:
+    - body
+    - 2308
+    - 2308
+  label: 10 法尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-12
+    span:
+    - body
+    - 2342
+    - 2342
+  label: 11 道標　道政
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-13
+    span:
+    - body
+    - 2417
+    - 2417
+  label: 12 道備
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-14
+    span:
+    - body
+    - 2507
+    - 2507
+  label: 13 蕭子良
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-15
+    span:
+    - body
+    - 2769
+    - 2769
+  label: 14 庾頡
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-16
+    span:
+    - body
+    - 2804
+    - 2804
+  label: 15 超度
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-17
+    span:
+    - body
+    - 2829
+    - 2829
+  label: 16 法化
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-18
+    span:
+    - body
+    - 2892
+    - 2892
+  label: 17 法瑗
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-19
+    span:
+    - body
+    - 2917
+    - 2917
+  label: 18 慧基
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-20
+    span:
+    - body
+    - 2942
+    - 2942
+  label: 19 王巾
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-21
+    span:
+    - body
+    - 2966
+    - 2966
+  label: 2 梁
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-22
+    span:
+    - body
+    - 2967
+    - 2967
+  label: 1 尼僧法
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-23
+    span:
+    - body
+    - 3836
+    - 3836
+  label: 2 妙光
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-24
+    span:
+    - body
+    - 3896
+    - 3896
+  label: 3 僧盛
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-25
+    span:
+    - body
+    - 3930
+    - 3930
+  label: 4 僧祐
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-26
+    span:
+    - body
+    - 4721
+    - 4721
+  label: 5 道歡
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-27
+    span:
+    - body
+    - 4762
+    - 4762
+  label: 6 曼陀羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-28
+    span:
+    - body
+    - 4875
+    - 4875
+  label: 7 僧伽婆羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-29
+    span:
+    - body
+    - 5403
+    - 5403
+  label: 8 木道賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-30
+    span:
+    - body
+    - 5431
+    - 5431
+  label: 9 月婆首那
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-31
+    span:
+    - body
+    - 5504
+    - 5504
+  label: 10 真諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-32
+    span:
+    - body
+    - 5941
+    - 5941
+  label: 11 僧旻
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-33
+    span:
+    - body
+    - 6014
+    - 6014
+  label: 12 僧紹
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-34
+    span:
+    - body
+    - 6066
+    - 6066
+  label: 13 寶唱
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-35
+    span:
+    - body
+    - 6317
+    - 6317
+  label: 14 法朗
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-36
+    span:
+    - body
+    - 6352
+    - 6352
+  label: 15 蕭衍
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-37
+    span:
+    - body
+    - 6866
+    - 6866
+  label: 16 慧令
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-38
+    span:
+    - body
+    - 6893
+    - 6893
+  label: 17 慧皎
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-39
+    span:
+    - body
+    - 6952
+    - 6952
+  label: 18 袁曇允
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-40
+    span:
+    - body
+    - 6983
+    - 6983
+  label: 19 蕭綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-41
+    span:
+    - body
+    - 7049
+    - 7049
+  label: 20 智藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-42
+    span:
+    - body
+    - 7126
+    - 7126
+  label: 21 虞孝敬
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-43
+    span:
+    - body
+    - 7196
+    - 7196
+  label: 3 周
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-44
+    span:
+    - body
+    - 7197
+    - 7197
+  label: 1 曇顯
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-45
+    span:
+    - body
+    - 7345
+    - 7345
+  label: 2 攘那跋陀羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-46
+    span:
+    - body
+    - 7428
+    - 7428
+  label: 3 達摩留支
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-47
+    span:
+    - body
+    - 7471
+    - 7471
+  label: 4 闍那耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-48
+    span:
+    - body
+    - 7691
+    - 7691
+  label: 5 耶舍崛多
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-49
+    span:
+    - body
+    - 7818
+    - 7818
+  label: 6 闍那崛多
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-50
+    span:
+    - body
+    - 7924
+    - 7924
+  label: 7 僧𪟢
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-51
+    span:
+    - body
+    - 8210
+    - 8210
+  label: 8 慧善
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-52
+    span:
+    - body
+    - 8365
+    - 8365
+  label: 9 忘名
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-53
+    span:
+    - body
+    - 8717
+    - 8717
+  label: 10 淨藹
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0011_T_011-mulu-54
+    span:
+    - body
+    - 8884
+    - 8884
+  label: 11 道安
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 9923
+  label: 歷代三寶紀卷第十二譯經大隨
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-1
+    span:
+    - body
+    - 862
+    - 862
+  label: 1 達摩般若（法智）
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-2
+    span:
+    - body
+    - 1043
+    - 1043
+  label: 2 毘尼多留支
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-3
+    span:
+    - body
+    - 1196
+    - 1196
+  label: 3 那連提耶舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-4
+    span:
+    - body
+    - 1698
+    - 1698
+  label: 4 僧就
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-5
+    span:
+    - body
+    - 2352
+    - 2352
+  label: 5 闍那崛多
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-6
+    span:
+    - body
+    - 4160
+    - 4160
+  label: 6 法上
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-7
+    span:
+    - body
+    - 4843
+    - 4843
+  label: 7 靈裕
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-8
+    span:
+    - body
+    - 5246
+    - 5246
+  label: 8 信行
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-9
+    span:
+    - body
+    - 5524
+    - 5524
+  label: 9 法經
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-10
+    span:
+    - body
+    - 5767
+    - 5767
+  label: 10 寶貴
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-11
+    span:
+    - body
+    - 6237
+    - 6237
+  label: 11 僧粲
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-12
+    span:
+    - body
+    - 6381
+    - 6381
+  label: 12 僧琨
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-13
+    span:
+    - body
+    - 6553
+    - 6553
+  label: 13 彥琮
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-14
+    span:
+    - body
+    - 6765
+    - 6765
+  label: 14 慧影
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-15
+    span:
+    - body
+    - 6920
+    - 6920
+  label: 15 郭誼
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-16
+    span:
+    - body
+    - 7167
+    - 7167
+  label: 16 侯君素
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-17
+    span:
+    - body
+    - 7190
+    - 7190
+  label: 17 徐同卿
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-18
+    span:
+    - body
+    - 7286
+    - 7286
+  label: 18 劉憑
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0011_T_012-mulu-19
+    span:
+    - body
+    - 7484
+    - 7484
+  label: 19 勅有司
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 6752
+  label: 歷代三寶紀卷第十三大乘錄入藏目
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 1 大乘錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-2
+    span:
+    - body
+    - 592
+    - 592
+  label: 1 大乘修多羅有譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-3
+    span:
+    - body
+    - 3744
+    - 3744
+  label: 2 大乘修多羅失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-4
+    span:
+    - body
+    - 5964
+    - 5964
+  label: 3 大乘毘尼有譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-5
+    span:
+    - body
+    - 6185
+    - 6185
+  label: 4 大乘毘尼失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-6
+    span:
+    - body
+    - 6304
+    - 6304
+  label: 5 大乘阿毘曇有譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0011_T_013-mulu-7
+    span:
+    - body
+    - 6723
+    - 6723
+  label: 6 大乘阿毘曇失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 5456
+  label: 歷代三寶紀卷第十四小乘錄入藏目
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 2 小乘錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-2
+    span:
+    - body
+    - 571
+    - 571
+  label: 1 小乘修多羅有譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-3
+    span:
+    - body
+    - 1681
+    - 1681
+  label: 2 小乘修多羅失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-4
+    span:
+    - body
+    - 4544
+    - 4544
+  label: 3 小乘毘尼有譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-5
+    span:
+    - body
+    - 4885
+    - 4885
+  label: 4 小乘毘尼失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-6
+    span:
+    - body
+    - 5137
+    - 5137
+  label: 5 小乘阿毘曇有譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0011_T_014-mulu-7
+    span:
+    - body
+    - 5367
+    - 5367
+  label: 6 小乘阿毘曇失譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0011_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 7353
+  label: 歷代三寶記卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0011_T_015-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 上開皇三寶錄表
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0011_T_015-mulu-2
+    span:
+    - body
+    - 296
+    - 296
+  label: 開皇三寶錄總目序
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0011_T_015-mulu-3
+    span:
+    - body
+    - 5057
+    - 5057
+  label: 見存經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0011_T_015-mulu-4
+    span:
+    - body
+    - 7074
+    - 7074
+  label: 未見經錄
+  type: mulu
+  level: 1
+hash: sha256:dd28769b1880c7fc80d786469aa979aaac1fb9ebcaa292ba9d090995c7d7f660
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
